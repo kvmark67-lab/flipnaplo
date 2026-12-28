@@ -1,0 +1,29 @@
+FLIPNAPLÓ – Windows 10 gyors indítás
+====================================
+
+1) Dugd be a pendrive-ot.
+2) Nyisd meg a szerver mappát.
+3) Dupla kattintás: Start-Flipnaplo.bat
+4) A böngésző megnyílik: http://127.0.0.1:4173
+
+A fekete ablakot ne zárd be, amíg használod.
+Leállítás: Ctrl+C, vagy az ablak bezárása.
+
+Nincs telepítés: a runtime mappában hordozható Node.js van.
+
+AZ ADATOK a pendrive-on vannak:
+  data\flipnaplo.json          – a napló
+  data\backups\                – automatikus biztonsági másolatok
+
+MÁSIK GÉPRŐL is elérhető ugyanazon a Wi-Fi-n:
+a szerverablakban kiírt "Masik geprol" címet nyisd meg,
+pl. http://192.168.1.42:4173
+Ha nem nyílik meg: futtasd a Tuzfal-engedelyezes.bat fájlt (UAC).
+
+Ugyanaz a napló minden gépen, mert az adatbázis a szerveren van.
+
+Port foglalt? Nem gond: a szerver 4173-tól felfelé keres szabad portot.
+
+Részletek: README-WINDOWS.md
+
+Raspberry Pi (opcionális): README-PI.md

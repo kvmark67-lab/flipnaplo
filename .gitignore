@@ -1,0 +1,17 @@
+# helyi adatok és titkok
+/data/
+/license-secret.txt
+/.env
+desktop/keygen-local.mjs
+HIRDETES.md
+*.exe
+*.log
+port.txt
+
+# más projektek és munkafájlok ebben a mappában
+/neon-breach/
+/panthera-osd/
+/.freebuff/
+/.cloud-attachments/
+/node_modules/
+/runtime/
